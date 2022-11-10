@@ -1,1 +1,0 @@
-All "html function" must be be created in <define/> block.
